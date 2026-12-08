@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7fb">
+<title>모아검색 · 책과 지식을 한 번에</title>
+<style>
+:root{font-family:Inter,"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#202b42;background:#f6f7fb;font-synthesis:none}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button,a,input{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a4baff;outline-offset:3px}button{border:1px solid #dde2ec;background:white;border-radius:9px;padding:9px 13px;color:#47536a;font-size:13px;font-weight:600}button:hover{background:#f1f4fc}main{max-width:1000px;margin:auto;padding:44px 28px 30px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;letter-spacing:-.6px}.logo{display:grid;place-items:center;background:#3759da;color:white;width:34px;height:34px;border-radius:11px}.brand small{margin-left:auto;font-size:12px;letter-spacing:0;font-weight:500;color:#8791a6}.intro{margin:48px 0 24px}.eyebrow{font-size:11px;letter-spacing:2px;color:#526cbe;font-weight:800}h1{font-size:34px;letter-spacing:-1.5px;margin:10px 0 12px;line-height:1.35}.intro p{font-size:14px;color:#758097;line-height:1.7;margin:0}.search-card{background:white;border:1px solid #e3e7f0;border-radius:17px;padding:25px;box-shadow:0 7px 25px #243e8310}label[for=keyword]{display:block;font-size:13px;font-weight:700;margin-bottom:12px}.search-line{display:flex;gap:10px}.search-input{position:relative;flex:1}.search-input svg{position:absolute;top:17px;left:16px;color:#8c98b0}#keyword{width:100%;border:1px solid #dce2ef;background:#fbfcff;border-radius:10px;padding:15px 16px 15px 46px;font-size:16px;color:#202b42}#keyword::placeholder{color:#9aa4b7}.primary{border-color:#3759da;background:#3759da;color:#fff;padding:14px 24px;font-size:14px}.primary:hover{background:#2d4ec5}.search-meta{display:flex;justify-content:space-between;gap:12px;margin-top:13px;font-size:12px;color:#8b95a8}.search-meta strong{color:#4b65bb;font-weight:600}.section-head{display:flex;align-items:center;justify-content:space-between;margin:32px 0 15px;gap:12px}h2{font-size:17px;letter-spacing:-.5px;margin:0}h2 span{color:#98a2b5;margin-left:6px;font-size:14px}.tools{display:flex;gap:7px;align-items:center}.select-all{display:flex;align-items:center;gap:7px;font-size:12px;color:#717e96;margin-right:8px;white-space:nowrap}input[type=checkbox]{accent-color:#3759da;width:17px;height:17px;cursor:pointer;margin:0}.sites{display:grid;gap:10px}.site{display:grid;grid-template-columns:20px 38px minmax(0,1fr) auto;gap:14px;align-items:center;background:#fff;border:1px solid #e3e7f0;border-radius:12px;padding:17px 18px;transition:border-color .15s}.site:focus-within{border-color:#8ba2ef}.site.unselected{background:#fafbfe}.site-number{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#eff3ff;color:#5c75ca;font-size:13px;font-weight:700}.site-fields{min-width:0;display:grid;gap:6px}.site-fields input{width:100%;min-width:0;border:1px solid transparent;border-radius:5px;padding:3px 6px;background:transparent;color:#28344c}.site-fields input:hover{border-color:#e1e6f0}.site-fields input:focus{background:#f8faff;border-color:#b2c1f1;outline:2px solid #e1e8ff}.site-fields .name{font-size:14px;font-weight:650}.site-fields .url{font-family:Consolas,monospace;font-size:11px;color:#8b96ab}.row-actions{display:flex;gap:5px}.icon-button{display:grid;place-items:center;padding:8px;border-color:transparent;background:transparent;color:#8c98af}.icon-button:hover{background:#eef2fc;color:#3759da}.icon-button.delete:hover{color:#c44a58;background:#fff0f1}.add-button{width:100%;margin-top:12px;background:transparent;border:1px dashed #cdd5e5;padding:15px;color:#6b7ea9}.add-button:hover{background:#edf1fc}.help{display:flex;gap:10px;align-items:flex-start;margin:21px 0;color:#8792a6;font-size:12px;line-height:1.8}.help svg{flex-shrink:0;margin-top:3px}code{background:#e9edf6;color:#5b6e9c;padding:2px 5px;border-radius:4px;font-size:11px}.footer{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #e2e6ef;padding-top:18px;margin-top:29px;font-size:11px;color:#9099ab}.footer-actions{display:flex;gap:13px;flex-wrap:wrap}.text-button{border:0;background:transparent;padding:0;color:#8a95a9;font-size:11px;font-weight:400}.text-button:hover{background:transparent;color:#3759da}.results{margin-top:18px;border:1px solid #dbe3fb;border-radius:12px;background:#f0f4ff;padding:18px}.results h2{font-size:14px}.results p{font-size:12px;line-height:1.8;color:#657493;margin:8px 0 12px}.result-links{display:flex;flex-wrap:wrap;gap:8px}.result-links a{font-size:12px;color:#3759da;border:1px solid #d2dcf7;border-radius:7px;background:white;text-decoration:none;padding:8px 11px}.result-links a:hover{background:#e7edff}.message{color:#b74353;font-size:13px;margin:12px 0 0;line-height:1.6}.empty{text-align:center;font-size:13px;color:#8591a6;padding:35px;background:#fff;border:1px solid #e3e7f0;border-radius:12px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#26334d;color:white;font-size:13px;border-radius:10px;padding:13px 18px;max-width:90vw;box-shadow:0 5px 20px #1a274333;z-index:10}.toast button{margin-left:12px;background:transparent;color:#c4d1ff;border:0;padding:0}svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}[hidden]{display:none!important}@media(max-width:640px){main{padding:25px 18px}.brand small{display:none}.intro{margin-top:36px}h1{font-size:28px}.search-card{padding:18px}.search-line{flex-direction:column}.search-meta{font-size:11px;flex-wrap:wrap}.site{grid-template-columns:18px minmax(0,1fr) auto;padding:14px 11px;gap:8px}.site-number{display:none}.site-fields .url{font-size:10px}.row-actions{gap:0}.icon-button{padding:7px}.section-head{align-items:center}.select-all{margin:0}.footer{align-items:flex-start;flex-direction:column}.help{font-size:11px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"></circle><path d="m15 15 5 5M8 10.5h5m-2.5-2.5v5"></path></svg></span>모아검색<small>나만의 멀티 검색 도구</small></header>
+  <section class="intro"><div class="eyebrow">ONE KEYWORD, MANY POSSIBILITIES</div><h1>한 번의 검색, 여러 곳의 발견.</h1><p>책부터 전자도서관까지, 찾고 싶은 지식을 한 번에 검색하세요.</p></section>
+  <section class="search-card" aria-label="멀티 검색">
+    <form id="search-form"><label for="keyword">무엇을 찾고 계신가요?</label><div class="search-line"><div class="search-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 5 5"></path></svg><input id="keyword" type="search" placeholder="검색어를 입력하세요" autocomplete="off" required=""></div><button class="primary" type="submit">한 번에 검색 ↗</button></div></form>
+    <div class="search-meta"><strong id="selection-count">7개 사이트에서 함께 검색합니다</strong><span>Enter 키로도 검색할 수 있어요</span></div>
+    <p id="message" class="message" role="alert" hidden=""></p>
+  </section>
+  <section id="results" class="results" hidden="" aria-label="검색 결과 링크"><h2 id="results-title"></h2><p id="results-note" role="status"></p><div id="popup-help" hidden="" style="background:#fff8e8;border:1px solid #edd7a4;border-radius:9px;padding:15px;margin:12px 0;color:#765313;font-size:13px;line-height:1.8"><strong>나머지 검색 탭이 팝업으로 차단되었습니다.</strong><ol style="margin:8px 0 12px;padding-left:22px"><li>Chrome 또는 Edge 주소창 오른쪽의 <b>팝업 차단 아이콘</b>을 누르세요.</li><li>이 페이지의 <b>팝업 및 리디렉션을 항상 허용</b>을 선택하고 완료를 누르세요.</li><li>아래 <b>안 열린 사이트만 다시 열기</b>를 누르세요.</li></ol><p style="margin:0 0 12px">앱 안의 미리보기에서 허용할 수 없다면, index.html을 Chrome 또는 Edge에서 직접 열어 주세요. 일반 웹페이지는 팝업 허용 설정을 자동으로 변경할 수 없습니다.</p><button type="button" id="retry-blocked">안 열린 사이트만 다시 열기</button></div><div id="result-links" class="result-links"></div></section>
+  <section aria-labelledby="sites-title"><div class="section-head"><h2 id="sites-title">검색 사이트 <span id="total-count">7</span></h2><div class="tools"><label class="select-all"><input id="select-all" type="checkbox">전체 선택</label></div></div><div id="sites" class="sites"><div class="site"><input type="checkbox" aria-label="위키독스 검색 선택"><span class="site-number">01</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="1번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="1번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="1번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="1번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="Google 도서 검색 선택"><span class="site-number">02</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="2번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="2번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="2번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="2번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="교보 전자책(구독형) 검색 선택"><span class="site-number">03</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="3번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="3번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="3번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="3번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="서울시교육청 전자도서관 검색 선택"><span class="site-number">04</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="4번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="4번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="4번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="4번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="교보문고 검색 선택"><span class="site-number">05</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="5번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="5번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="5번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="5번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="국립중앙도서관 검색 선택"><span class="site-number">06</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="6번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="6번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="6번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="6번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div><div class="site"><input type="checkbox" aria-label="새 사이트 검색 선택"><span class="site-number">07</span><div class="site-fields"><input type="text" class="name" placeholder="사이트 이름" aria-label="7번 사이트 이름" maxlength="120"><input type="text" class="url" placeholder="https://example.com/search?q=%keyword%" aria-label="7번 검색 주소 (%keyword% 포함)" spellcheck="false" autocapitalize="off"></div><div class="row-actions"><button type="button" class="icon-button" title="이 사이트만 검색" aria-label="7번 사이트만 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></button><button type="button" class="icon-button delete" title="사이트 삭제" aria-label="7번 사이트 삭제"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"></path></svg></button></div></div></div><button type="button" id="add-site" class="add-button">＋ 검색 사이트 추가</button></section>
+  <aside class="help"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6m0-10v.2"></path></svg><div>이름과 주소를 클릭해 바로 편집하세요. 주소의 <code>%keyword%</code> 자리에 검색어가 들어갑니다.<br>여러 탭을 열려면 브라우저에서 이 페이지의 팝업을 허용해 주세요. 차단되어도 검색 링크는 이용할 수 있습니다.</div></aside>
+  <footer class="footer"><span id="save-state" role="status">목록은 이 브라우저에 자동 저장됩니다.</span><div class="footer-actions"><button type="button" id="export" class="text-button">목록 내보내기</button><button type="button" id="import" class="text-button">목록 가져오기</button><button type="button" id="reset" class="text-button">기본 목록 복원</button><button type="button" id="cloud-save" class="text-button">☁ 서버 기본목록으로 저장</button></div></footer>
+  <input type="file" id="import-file" accept="application/json,.json" hidden="">
+</main>
+<div id="toast" class="toast" role="status" hidden=""></div>
+<script>
+'use strict';
+const STORAGE_KEY='moa-search-sites-v1';
+const DEFAULTS=[
+ {name:'위키독스',url:'https://wikidocs.net/global_search/?kw=%keyword%',enabled:true},
+ {name:'Google 도서',url:'https://www.google.com/search?hl=ko&tbo=p&tbm=bks&q=%keyword%',enabled:true},
+ {name:'교보 전자책(구독형)',url:'https://gnlib.dkyobobook.co.kr/search/searchList.ink?schClst=all&schDvsn=000&orderByKey=&schTxt=%keyword%',enabled:true},
+ {name:'서울시교육청 전자도서관',url:'https://e-lib.sen.go.kr/contents/search?type=&searchOpt=0&searchKeyword=%keyword%',enabled:true},
+ {name:'교보문고',url:'https://search.kyobobook.co.kr/search?keyword=%keyword%&gbCode=TOT&target=total',enabled:true},
+ {name:'국립중앙도서관',url:'https://www.nl.go.kr/NL/contents/search.do?resultType=&pageNum=1&order=desc&sort=ipub_year&srchTarget=toc&kwd=%keyword%&systemType=&lnbTypeName=&category=&hanjaFlag=&reSrchFlag=&lnbCategory=&licYn=&kdcName1s=&manageName=&langName=&ipubYear=&',enabled:true}
+];
+const $=id=>document.getElementById(id);
+const cloneDefaults=()=>DEFAULTS.map(site=>({...site}));
+let sites=cloneDefaults(),toastTimer,undoDelete=null,storageWarning='';
+let pendingTargets=[],searchTotal=0;
+function validShape(data){return Array.isArray(data)&&data.length<=100&&data.every(s=>s&&typeof s.name==='string'&&typeof s.url==='string'&&typeof s.enabled==='boolean');}
+try{const raw=localStorage.getItem(STORAGE_KEY);if(raw!==null){const saved=JSON.parse(raw);if(!validShape(saved))throw new Error('형식 오류');sites=saved;}}catch(e){storageWarning='저장된 목록을 읽지 못했습니다. 기본 목록을 표시합니다.';}
+// Apply this list update once, preserving custom entries and later user edits/deletions.
+try{
+ const updateKey=STORAGE_KEY+'-catalog-update-20261031';
+ if(localStorage.getItem(updateKey)!=='1'){
+  sites.forEach(site=>{if(site.name==='강남구 전자도서관'&&site.url===DEFAULTS[2].url)site.name=DEFAULTS[2].name;});
+  if(!sites.some(site=>site.url.trim()===DEFAULTS[5].url))sites.push({...DEFAULTS[5]});
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(sites));
+  localStorage.setItem(updateKey,'1');
+ }
+}catch(e){storageWarning='목록 변경사항을 저장하지 못했습니다. 목록 내보내기로 보관해 주세요.';}
+function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(sites));$('save-state').textContent='자동 저장됨 · 이 브라우저에 보관됩니다.';}catch(e){$('save-state').textContent='자동 저장이 불가능합니다. 목록 내보내기로 보관해 주세요.';}}
+function message(text=''){$('message').textContent=text;$('message').hidden=!text;}
+function toast(text,undo=false){clearTimeout(toastTimer);$('toast').replaceChildren(document.createTextNode(text));if(undo){const b=document.createElement('button');b.textContent='되돌리기';b.onclick=()=>{if(undoDelete){sites.splice(undoDelete.index,0,undoDelete.site);undoDelete=null;save();render();}$('toast').hidden=true;};$('toast').append(b);}$('toast').hidden=false;toastTimer=setTimeout(()=>{$('toast').hidden=true;undoDelete=null;},7000);}
+function counts(){const count=sites.filter(s=>s.enabled).length;$('selection-count').textContent=`${count}개 사이트에서 함께 검색합니다`;$('total-count').textContent=sites.length;$('select-all').checked=sites.length>0&&count===sites.length;$('select-all').indeterminate=count>0&&count<sites.length;}
+const openIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>';
+const deleteIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"/></svg>';
+function render(){
+ $('sites').replaceChildren();
+ if(!sites.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='등록된 사이트가 없습니다. 검색 사이트를 추가해 주세요.';$('sites').append(empty);}
+ sites.forEach((site,index)=>{
+  const row=document.createElement('div');row.className='site'+(site.enabled?'':' unselected');
+  const check=document.createElement('input');check.type='checkbox';check.checked=site.enabled;check.setAttribute('aria-label',`${site.name||'새 사이트'} 검색 선택`);check.onchange=()=>{site.enabled=check.checked;row.classList.toggle('unselected',!site.enabled);save();counts();};
+  const number=document.createElement('span');number.className='site-number';number.textContent=String(index+1).padStart(2,'0');
+  const fields=document.createElement('div');fields.className='site-fields';
+  const name=document.createElement('input');name.type='text';name.className='name';name.value=site.name;name.placeholder='사이트 이름';name.setAttribute('aria-label',`${index+1}번 사이트 이름`);name.maxLength=120;name.oninput=()=>{site.name=name.value;check.setAttribute('aria-label',`${site.name||'새 사이트'} 검색 선택`);save();};
+  const url=document.createElement('input');url.type='text';url.className='url';url.value=site.url;url.placeholder='https://example.com/search?q=%keyword%';url.setAttribute('aria-label',`${index+1}번 검색 주소 (%keyword% 포함)`);url.spellcheck=false;url.autocapitalize='off';url.oninput=()=>{site.url=url.value;save();};
+  fields.append(name,url);
+  const actions=document.createElement('div');actions.className='row-actions';
+  const open=document.createElement('button');open.type='button';open.className='icon-button';open.innerHTML=openIcon;open.title='이 사이트만 검색';open.setAttribute('aria-label',`${index+1}번 사이트만 검색`);open.onclick=()=>runSearch([site]);
+  const del=document.createElement('button');del.type='button';del.className='icon-button delete';del.innerHTML=deleteIcon;del.title='사이트 삭제';del.setAttribute('aria-label',`${index+1}번 사이트 삭제`);del.onclick=()=>{undoDelete={site:{...site},index};sites.splice(index,1);save();render();toast('사이트를 삭제했습니다.',true);};
+  actions.append(open,del);row.append(check,number,fields,actions);$('sites').append(row);
+ });counts();$('add-site').disabled=sites.length>=100;
+}
+function buildURL(site,keyword){
+ if(!site.name.trim())throw new Error('사이트 이름을 입력해 주세요.');
+ const template=site.url.trim();
+ if(!template.includes('%keyword%'))throw new Error(`${site.name}: 주소에 %keyword%를 넣어 주세요.`);
+ let parsed;try{parsed=new URL(template.split('%keyword%').join(encodeURIComponent(keyword)));}catch(e){throw new Error(`${site.name}: 올바른 검색 주소를 입력해 주세요.`);}
+ if(!['http:','https:'].includes(parsed.protocol)||parsed.username||parsed.password)throw new Error(`${site.name}: http:// 또는 https:// 검색 주소를 입력해 주세요.`);
+ const base=new URL(template.split('%keyword%').join(''));
+ if(base.origin!==parsed.origin)throw new Error(`${site.name}: %keyword%는 도메인 다음의 경로나 검색 조건에 넣어 주세요.`);
+ return parsed.href;
+}
+function openSearchTargets(targets){
+ const blocked=[];
+ // Keep every open call synchronous within the user's click/submit event.
+ // Popup permission is required for browsers that allow only one tab per gesture.
+ for(const target of targets){
+  let tab=null;
+  try{tab=window.open(target.url,'_blank');}catch(e){}
+  if(tab){try{tab.opener=null;}catch(e){}}else{blocked.push(target);}
+ }
+ pendingTargets=blocked;
+ const opened=searchTotal-pendingTargets.length;
+ $('results-note').textContent=pendingTargets.length?`${searchTotal}개 중 ${opened}개 탭 열기 요청이 허용되었고, ${pendingTargets.length}개가 차단되었습니다. 아래 안내에 따라 팝업을 허용해 주세요.`:`선택한 ${searchTotal}개 사이트의 검색 탭 열기를 모두 요청했습니다. 아래 링크로 다시 열 수도 있습니다.`;
+ $('popup-help').hidden=pendingTargets.length===0;
+ $('retry-blocked').textContent=`안 열린 ${pendingTargets.length}개 사이트만 다시 열기`;
+ $('results').hidden=false;
+}
+function runSearch(selected){
+ message();const keyword=$('keyword').value.trim();
+ if(!keyword){message('검색어를 입력해 주세요.');$('keyword').focus();return;}
+ if(!selected.length){message('검색할 사이트를 하나 이상 선택해 주세요.');return;}
+ let targets;try{targets=selected.map(site=>({name:site.name,url:buildURL(site,keyword)}));}catch(e){message(e.message);return;}
+ $('result-links').replaceChildren();
+ targets.forEach(target=>{const a=document.createElement('a');a.textContent=target.name+' ↗';a.href=target.url;a.target='_blank';a.rel='noopener noreferrer';$('result-links').append(a);});
+ $('results-title').textContent=`“${keyword}” 검색 링크 ${targets.length}개`;
+ searchTotal=targets.length;
+ openSearchTargets(targets);
+}
+$('retry-blocked').onclick=()=>{if(pendingTargets.length)openSearchTargets(pendingTargets);};
+$('search-form').onsubmit=e=>{e.preventDefault();runSearch(sites.filter(s=>s.enabled));};
+$('select-all').onchange=e=>{sites.forEach(s=>s.enabled=e.target.checked);save();render();};
+$('add-site').onclick=()=>{sites.push({name:'',url:'',enabled:true});save();render();$('sites').lastElementChild.querySelector('.name').focus();};
+$('reset').onclick=()=>{if(confirm(`현재 목록을 기본 ${DEFAULTS.length}개 사이트로 바꿀까요? 필요하면 먼저 목록을 내보내 주세요.`)){sites=cloneDefaults();undoDelete=null;save();render();message();toast('기본 목록을 복원했습니다.');}};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify(sites,null,2)],{type:'application/json;charset=utf-8'});const objectURL=URL.createObjectURL(blob);const a=document.createElement('a');a.href=objectURL;a.download='moa-search-sites.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(objectURL),1000);};
+$('import').onclick=()=>$('import-file').click();
+$('import-file').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>1000000)throw new Error('1MB 이하의 목록 파일을 선택해 주세요.');const data=JSON.parse(await file.text());if(!validShape(data))throw new Error('올바른 목록 JSON 파일이 아닙니다. 최대 100개까지 가져올 수 있습니다.');data.forEach(s=>buildURL(s,'검색어'));if(confirm(`현재 목록을 파일의 ${data.length}개 사이트로 바꿀까요?`)){sites=data.map(s=>({name:s.name,url:s.url,enabled:s.enabled}));undoDelete=null;save();render();message();toast('목록을 가져왔습니다.');}}catch(err){message(err instanceof SyntaxError?'JSON 파일을 읽을 수 없습니다. 파일 내용을 확인해 주세요.':err.message);}finally{e.target.value='';}};
+render();if(storageWarning)message(storageWarning);
+
+// ===== Cloudflare KV 연동 =====
+// 서버(KV)에 저장된 목록을 '기본 목록'으로 사용합니다.
+// 이 브라우저에 저장된 목록이 없으면 서버 목록을 불러오고, '기본 목록 복원'도 서버 목록으로 복원합니다.
+const hadLocal=(()=>{try{return localStorage.getItem(STORAGE_KEY)!==null;}catch(e){return false;}})();
+(async()=>{
+ try{
+  const r=await fetch('/api/sites',{cache:'no-store'});
+  if(!r.ok)return;
+  const data=await r.json();
+  if(!validShape(data.sites)||!data.sites.length)return;
+  DEFAULTS.splice(0,DEFAULTS.length,...data.sites.map(s=>({name:s.name,url:s.url,enabled:s.enabled})));
+  if(!hadLocal){sites=cloneDefaults();save();render();}
+ }catch(e){/* 서버 없이(로컬 파일로) 열면 기존처럼 동작 */}
+})();
+$('cloud-save').onclick=async()=>{
+ let key='';try{key=localStorage.getItem('moa-admin-key')||'';}catch(e){}
+ if(!key){key=prompt('관리자 키를 입력하세요 (Cloudflare 환경변수 ADMIN_KEY)')||'';if(!key)return;}
+ try{
+  sites.forEach(s=>buildURL(s,'검색어'));
+  const r=await fetch('/api/sites',{method:'PUT',headers:{'Content-Type':'application/json','X-Admin-Key':key},body:JSON.stringify({sites})});
+  if(r.status===401){try{localStorage.removeItem('moa-admin-key');}catch(e){}toast('관리자 키가 올바르지 않습니다.');return;}
+  if(!r.ok)throw new Error((await r.text())||'저장 실패');
+  try{localStorage.setItem('moa-admin-key',key);}catch(e){}
+  DEFAULTS.splice(0,DEFAULTS.length,...sites.map(s=>({...s})));
+  toast(`서버 기본 목록으로 ${sites.length}개 사이트를 저장했습니다.`);
+ }catch(e){message('서버 저장 실패: '+e.message);}
+};
+</script>
+</body>
+</html>
